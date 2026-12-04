@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "supermine_3000:mob_mimic",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/supermine_mob_mimic"
+      },
+      "geometry": {
+        "default": "geometry.supermine_mob_mimic"
+      },
+      "render_controllers": [
+        "controller.render.supermine_mob_mimic"
+      ]
+    }
+  }
+}

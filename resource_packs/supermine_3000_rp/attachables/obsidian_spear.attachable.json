@@ -1,0 +1,23 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "supermine_3000:obsidian_spear",
+      "item": {
+        "supermine_3000:obsidian_spear": "query.owner_identifier == 'minecraft:player'"
+      },
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/items/supermine_3000_spear_held"
+      },
+      "geometry": {
+        "default": "geometry.supermine_3000_obsidian_spear"
+      },
+      "render_controllers": [
+        "controller.render.supermine_3000_obsidian_spear"
+      ]
+    }
+  }
+}

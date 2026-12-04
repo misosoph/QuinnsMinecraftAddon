@@ -37,10 +37,16 @@ $addons = @(
     ResourcePackName = "quinns_craftable_gear_rp"
   },
   @{
-    PackageName = "quinns-mine-some-dirt"
-    StagingName = "quinns-mine-some-dirt-addon"
-    BehaviorPackName = "quinns_mine_some_dirt_bp"
-    ResourcePackName = "quinns_mine_some_dirt_rp"
+    PackageName = "a-super-frenzy-miner-3000"
+    StagingName = "a-super-frenzy-miner-3000-addon"
+    BehaviorPackName = "supermine_3000_bp"
+    ResourcePackName = "supermine_3000_rp"
+  },
+  @{
+    PackageName = "super-duper-autominer3000"
+    StagingName = "super-duper-autominer3000-addon"
+    BehaviorPackName = "auto_miner_3000_bp"
+    ResourcePackName = "auto_miner_3000_rp"
   },
   @{
     PackageName = "quinns-redstone-fun"
@@ -57,8 +63,8 @@ New-Item -ItemType Directory -Force -Path $dist | Out-Null
 foreach ($addon in $addons) {
   $behaviorPackName = $addon.BehaviorPackName
   $resourcePackName = $addon.ResourcePackName
-  $behaviorPackSource = Join-Path $projectRoot "behavior_packs\$behaviorPackName"
-  $resourcePackSource = Join-Path $projectRoot "resource_packs\$resourcePackName"
+  $behaviorPackSource = Join-Path (Join-Path $projectRoot "behavior_packs") $behaviorPackName
+  $resourcePackSource = Join-Path (Join-Path $projectRoot "resource_packs") $resourcePackName
   $stagingRoot = Join-Path $dist $addon.StagingName
   $zipPath = Join-Path $dist "$($addon.PackageName).zip"
   $mcaddonPath = Join-Path $dist "$($addon.PackageName).mcaddon"

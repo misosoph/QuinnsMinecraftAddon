@@ -1,0 +1,41 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Super Duper Autominer3000",
+    "description": "A redstone-powered mining robot with a 30-slot ore inventory.",
+    "uuid": "e93f40d3-34ca-4465-b02f-6e84c9aa8fe2",
+    "version": [1, 3, 0],
+    "min_engine_version": [1, 21, 60]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "193765e8-94c2-46ae-b42f-96da2619a579",
+      "version": [1, 3, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "entry": "scripts/main.js",
+      "uuid": "48441456-84d0-4397-bd72-fbba3b3236ce",
+      "version": [1, 3, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.17.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "1.2.0"
+    },
+    {
+      "uuid": "63872026-56ee-42e6-a86d-a700159b9074",
+      "version": [1, 3, 0]
+    }
+  ],
+  "metadata": {
+    "authors": ["Quinn"]
+  }
+}

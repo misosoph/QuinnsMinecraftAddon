@@ -1,0 +1,66 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:item": {
+    "description": {
+      "identifier": "supermine_3000:super_pickaxe",
+      "menu_category": {
+        "category": "equipment",
+        "group": "itemGroup.name.pickaxe"
+      }
+    },
+    "components": {
+      "minecraft:display_name": {
+        "value": "Supermine 3000"
+      },
+      "minecraft:icon": {
+        "textures": {
+          "default": "supermine_3000_pickaxe"
+        }
+      },
+      "minecraft:hand_equipped": true,
+      "minecraft:max_stack_size": 1,
+      "minecraft:durability": {
+        "max_durability": 4096
+      },
+      "minecraft:enchantable": {
+        "slot": "pickaxe",
+        "value": 15
+      },
+      "minecraft:tags": {
+        "tags": [
+          "minecraft:is_pickaxe"
+        ]
+      },
+      "minecraft:digger": {
+        "use_efficiency": true,
+        "destroy_speeds": [
+          {
+            "block": {
+              "tags": "query.any_tag('stone')"
+            },
+            "speed": 30
+          },
+          { "block": "minecraft:coal_ore", "speed": 30 },
+          { "block": "minecraft:deepslate_coal_ore", "speed": 30 },
+          { "block": "minecraft:copper_ore", "speed": 30 },
+          { "block": "minecraft:deepslate_copper_ore", "speed": 30 },
+          { "block": "minecraft:iron_ore", "speed": 30 },
+          { "block": "minecraft:deepslate_iron_ore", "speed": 30 },
+          { "block": "minecraft:gold_ore", "speed": 30 },
+          { "block": "minecraft:deepslate_gold_ore", "speed": 30 },
+          { "block": "minecraft:redstone_ore", "speed": 30 },
+          { "block": "minecraft:deepslate_redstone_ore", "speed": 30 },
+          { "block": "minecraft:lapis_ore", "speed": 30 },
+          { "block": "minecraft:deepslate_lapis_ore", "speed": 30 },
+          { "block": "minecraft:diamond_ore", "speed": 30 },
+          { "block": "minecraft:deepslate_diamond_ore", "speed": 30 },
+          { "block": "minecraft:emerald_ore", "speed": 30 },
+          { "block": "minecraft:deepslate_emerald_ore", "speed": 30 },
+          { "block": "minecraft:nether_quartz_ore", "speed": 30 },
+          { "block": "minecraft:nether_gold_ore", "speed": 30 },
+          { "block": "minecraft:ancient_debris", "speed": 30 }
+        ]
+      }
+    }
+  }
+}

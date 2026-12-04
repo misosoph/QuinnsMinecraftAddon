@@ -1,0 +1,18 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "supermine_3000:big_iron_pickaxe"
+    },
+    "tags": ["crafting_table"],
+    "ingredients": [
+      { "item": "minecraft:iron_pickaxe" },
+      { "item": "minecraft:iron_pickaxe" },
+      { "item": "minecraft:iron_pickaxe" }
+    ],
+    "result": {
+      "item": "supermine_3000:big_iron_pickaxe",
+      "count": 1
+    }
+  }
+}

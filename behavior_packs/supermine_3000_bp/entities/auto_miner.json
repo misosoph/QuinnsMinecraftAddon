@@ -1,0 +1,49 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "supermine_3000:auto_miner",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": ["supermine_3000_auto_miner", "inanimate"]
+      },
+      "minecraft:health": {
+        "value": 20,
+        "max": 20
+      },
+      "minecraft:collision_box": {
+        "width": 1,
+        "height": 1
+      },
+      "minecraft:physics": {
+        "has_gravity": true,
+        "has_collision": true
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:nameable": {},
+      "minecraft:inventory": {
+        "inventory_size": 30,
+        "container_type": "container",
+        "private": false
+      },
+      "minecraft:interact": {
+        "interactions": [
+          {
+            "interact_text": "Open Auto Miner inventory and route",
+            "swing": false
+          }
+        ]
+      },
+      "minecraft:loot": {
+        "table": "loot_tables/entities/auto_miner.json"
+      }
+    }
+  }
+}

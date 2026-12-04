@@ -66,15 +66,41 @@ A standalone behavior/resource pack that adds shaped crafting recipes for:
 - Trident: three quartz across the top row, blue dye in the center, and a stick in the bottom-center slot.
 - Elytra: redstone dust in the center and sand in the bottom-center slot.
 
-### Quinn's Mine Some Dirt (v1.0.0)
+### A-Super Frenzy Miner 3000 (v2.5.5)
 
-Activate **Quinn's Mine Some Dirt Resources** and **Quinn's Mine Some Dirt** in a Bedrock 1.21.60+ world. No experimental features are required.
+Activate **A-Super Frenzy Miner 3000 Resources** and **A-Super Frenzy Miner 3000** in a Bedrock 1.21.60+ world.
 
-- Break dirt, grass blocks, coarse dirt, or rooted dirt by hand or with any tool to get one bonus prize at the broken block, alongside normal dirt drops. Works in Survival and Creative, including placed dirt and Silk Touch.
-- 80% of prizes draw from all vanilla item types that the installed game can create as item stacks: blocks, weapons, food, spawn eggs, rare treasure, and more. Air and non-item entities cannot be dropped. Enchantable prizes have a 50% chance of a compatible random enchantment.
-- 10% of prizes are random drinking, splash, or lingering potions (including extended/strong effects); 10% are enchanted tools, weapons, armor, or books, with treasure enchantments allowed.
-- Run `/function mine_some_dirt_kit` with cheats enabled for 64 dirt and a shovel. Mining itself does not require cheats. Explosions and command-based block removal do not trigger the player mining bonus.
-- Download **quinns-mine-some-dirt-addon-v1** from GitHub Actions, extract the ZIP, and open `quinns-mine-some-dirt.mcaddon`. Separate BP/RP imports are included. Both manifests start at version `1.0.0` with unique UUIDs.
+- Craft the Supermine 3000 with a netherite pickaxe in the center, diamonds in the surrounding top and middle slots, and a stick below.
+- Its pickaxe tool breaks stone and pickaxe-diggable blocks much faster than a vanilla pickaxe, has 4096 durability, and supports pickaxe enchantments.
+- Craft a **Big Iron Pickaxe** with any three iron pickaxes in a crafting table. Each block you break with it clears a 9×9 plane aligned to the face you mined, using ordinary iron-pickaxe mineable blocks and loot.
+- Both custom pickaxes have illustrated inventory icons: a gold-and-cyan Supermine and a large iron Big Iron Pickaxe.
+- Craft the **Obsidian Spear** by stacking two obsidian above one stick. Its hit script deals 1,000 damage and it has no durability component, so it never wears out. Hitting a mob or using the spear triggers its lunge, with a two-second cooldown.
+- The Obsidian Spear has its own inventory icon and a 3D obsidian model when held.
+- Use the spear to lunge forward with a very strong, capped impulse; it has a two-second cooldown.
+- Spear hits apply ten harmful status effects to mobs for 30 seconds; players are not affected by the effect script.
+- Craft the **Obsidian Armor** set from obsidian. It uses the standard iron-armor silhouette recolored dark obsidian with subtle violet highlights. The full set provides 1,000 armor points (helmet 150, chestplate 400, leggings 300, boots 150) and never wears out.
+- The **Auto Miner** is also included: craft it with redstone in the top-center, an iron pickaxe in the middle-center, iron blocks on either side, and three obsidian along the bottom row.
+- Place the Auto Miner to dig a 3×3 tunnel each second, collect ores in its 30-slot inventory, and pause at full inventory or unbreakable/container blocks. Interact with it to open the inventory and enter coordinates, a cardinal direction, or `stop` in its route field.
+- Run `/function supermine_3000_kit` with cheats enabled to get the tools, Auto Miner, and full Obsidian Armor set.
+- To get an item directly with cheats, use `/give @s supermine_3000:obsidian_spear`, `/give @s supermine_3000:obsidian_helmet`, `/give @s supermine_3000:obsidian_chestplate`, `/give @s supermine_3000:obsidian_leggings`, or `/give @s supermine_3000:obsidian_boots`.
+- The original **Super Duper Autominer3000** add-on remains available as a separate pack.
+- Run `/function summon_mob_mimic` with cheats enabled to summon the 100,000-HP Mob Mimic. Its visible mash-up has creeper, skeleton, zombie, and wither heads, spider legs, Warden horns, Blaze rods, and cycles through melee, arrows, terrain-safe explosions, teleporting, fireballs, and a sonic attack.
+- Download **a-super-frenzy-miner-3000-addon** from GitHub Actions, extract the ZIP, and open `a-super-frenzy-miner-3000.mcaddon`. Separate BP/RP imports are included.
+
+### Super Duper Autominer3000 (v1.3.0)
+
+The standalone version remains available separately. Its Auto Miner is also included in **A-Super Frenzy Miner 3000**.
+
+Activate **Super Duper Autominer3000 Resources** and **Super Duper Autominer3000** in a Bedrock 1.21.60+ world to use the standalone pack.
+
+- Craft it with redstone dust in the top-center slot, an iron block on each side of an iron pickaxe in the middle row, and three obsidian across the bottom row.
+- Place the redstone block miner in its obsidian-colored cart to automatically dig a 3×3 tunnel forward, one block deep per second.
+- Its large illustrated inventory icon shows the redstone miner riding in its obsidian-colored cart.
+- It stores drops from vanilla ore blocks in its 30-slot inventory. It discards non-ore drops and pauses when an ore stack will not fit.
+- It stops at bedrock, other unbreakable blocks, or containers so it cannot destroy their contents.
+- Tap/interact with the miner to open its inventory screen. Enter `x y z` (or comma-separated coordinates), `north`, `south`, `east`, `west`, or `stop` in the top field to set its route. Choose an inventory slot in the dropdown to transfer that ore stack into your inventory.
+- Run `/function auto_miner_3000_kit` with cheats enabled to get one.
+- Download **super-duper-autominer3000-addon** from GitHub Actions and open `super-duper-autominer3000.mcaddon`. Separate BP/RP imports are included.
 
 ### Quinn's Redstone Fun (v2.0.1)
 
@@ -262,9 +288,12 @@ This creates:
 - `dist/quinns-craftable-gear.mcaddon`
 - `dist/quinns-craftable-gear-bp.mcpack`
 - `dist/quinns-craftable-gear-rp.mcpack`
-- `dist/quinns-mine-some-dirt.mcaddon`
-- `dist/quinns-mine-some-dirt-bp.mcpack`
-- `dist/quinns-mine-some-dirt-rp.mcpack`
+- `dist/a-super-frenzy-miner-3000.mcaddon`
+- `dist/a-super-frenzy-miner-3000-bp.mcpack`
+- `dist/a-super-frenzy-miner-3000-rp.mcpack`
+- `dist/super-duper-autominer3000.mcaddon`
+- `dist/super-duper-autominer3000-bp.mcpack`
+- `dist/super-duper-autominer3000-rp.mcpack`
 - `dist/quinns-redstone-fun.mcaddon`
 - `dist/quinns-redstone-fun-bp.mcpack`
 - `dist/quinns-redstone-fun-rp.mcpack`

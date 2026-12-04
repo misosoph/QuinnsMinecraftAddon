@@ -38,10 +38,16 @@ $addons = @(
     ResourceDisplayName = "Quinn's Craftable Gear Add-On Resources"
   },
   @{
-    BehaviorDisplayName = "Quinn's Mine Some Dirt"
-    ResourceDisplayName = "Quinn's Mine Some Dirt Resources"
-    BehaviorPackName = "quinns_mine_some_dirt_bp"
-    ResourcePackName = "quinns_mine_some_dirt_rp"
+    BehaviorDisplayName = "A-Super Frenzy Miner 3000"
+    ResourceDisplayName = "A-Super Frenzy Miner 3000 Resources"
+    BehaviorPackName = "supermine_3000_bp"
+    ResourcePackName = "supermine_3000_rp"
+  },
+  @{
+    BehaviorDisplayName = "Super Duper Autominer3000"
+    ResourceDisplayName = "Super Duper Autominer3000 Resources"
+    BehaviorPackName = "auto_miner_3000_bp"
+    ResourcePackName = "auto_miner_3000_rp"
   },
   @{
     BehaviorDisplayName = "Quinn's Redstone Fun"

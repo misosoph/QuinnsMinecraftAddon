@@ -1,0 +1,47 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "A-Super Frenzy Miner 3000",
+    "description": "Mine with the Auto Miner, craft obsidian armor and weapons, and challenge the Mob Mimic.",
+    "uuid": "5201bce8-b3be-4c9a-af23-63fa4057403a",
+    "version": [2, 5, 5],
+    "min_engine_version": [
+      1,
+      21,
+      60
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "33f02a93-1abb-43c8-aa29-8e94a248059b",
+      "version": [2, 5, 5]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "entry": "scripts/main.js",
+      "uuid": "0360e856-7275-4a5b-9cf1-f6149901706e",
+      "version": [2, 5, 5]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.17.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "1.2.0"
+    },
+    {
+      "uuid": "d05d835f-83e7-48a0-81b2-a026fd22b935",
+      "version": [2, 5, 5]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "Quinn"
+    ]
+  }
+}

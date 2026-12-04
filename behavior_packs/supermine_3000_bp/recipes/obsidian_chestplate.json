@@ -1,0 +1,19 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "supermine_3000:obsidian_chestplate"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["O O", "OOO", "OOO"],
+    "key": {
+      "O": {
+        "item": "minecraft:obsidian"
+      }
+    },
+    "result": {
+      "item": "supermine_3000:obsidian_chestplate",
+      "count": 1
+    }
+  }
+}

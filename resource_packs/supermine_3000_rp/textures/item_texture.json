@@ -1,0 +1,30 @@
+{
+  "resource_pack_name": "supermine_3000_rp",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "supermine_3000_pickaxe": {
+      "textures": "textures/items/supermine_3000_pickaxe"
+    },
+    "supermine_3000_big_iron_pickaxe": {
+      "textures": "textures/items/supermine_3000_big_iron_pickaxe"
+    },
+    "supermine_3000_obsidian_spear": {
+      "textures": "textures/items/supermine_3000_obsidian_spear"
+    },
+    "supermine_3000_auto_miner": {
+      "textures": "textures/items/supermine_3000_auto_miner"
+    },
+    "supermine_3000_obsidian_helmet": {
+      "textures": "textures/items/supermine_3000_obsidian_helmet"
+    },
+    "supermine_3000_obsidian_chestplate": {
+      "textures": "textures/items/supermine_3000_obsidian_chestplate"
+    },
+    "supermine_3000_obsidian_leggings": {
+      "textures": "textures/items/supermine_3000_obsidian_leggings"
+    },
+    "supermine_3000_obsidian_boots": {
+      "textures": "textures/items/supermine_3000_obsidian_boots"
+    }
+  }
+}

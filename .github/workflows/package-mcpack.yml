@@ -69,15 +69,34 @@ jobs:
             dist/quinns-craftable-gear-rp.mcpack
           if-no-files-found: error
 
-      - name: Upload Mine Some Dirt v1 artifact
+      - name: Upload A-Super Frenzy Miner 3000 artifact
         uses: actions/upload-artifact@v4
         with:
-          name: quinns-mine-some-dirt-addon-v1
+          name: a-super-frenzy-miner-3000-addon
           path: |
-            dist/quinns-mine-some-dirt.mcaddon
-            dist/quinns-mine-some-dirt-bp.mcpack
-            dist/quinns-mine-some-dirt-rp.mcpack
+            dist/a-super-frenzy-miner-3000.mcaddon
+            dist/a-super-frenzy-miner-3000-bp.mcpack
+            dist/a-super-frenzy-miner-3000-rp.mcpack
           if-no-files-found: error
+
+      - name: Upload Super Duper Autominer3000 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: super-duper-autominer3000-addon
+          path: |
+            dist/super-duper-autominer3000.mcaddon
+            dist/super-duper-autominer3000-bp.mcpack
+            dist/super-duper-autominer3000-rp.mcpack
+          if-no-files-found: error
+
+      - name: Validate Super Duper Autominer3000
+        run: node tests/auto-miner-3000.test.cjs
+
+      - name: Validate A-Super Frenzy Miner 3000
+        run: |
+          node tests/supermine-3000.test.cjs
+          node tests/supermine-area-mining.test.cjs
+          node tests/supermine-mob-mimic.test.cjs
 
       - name: Validate Redstone Fun
         run: |

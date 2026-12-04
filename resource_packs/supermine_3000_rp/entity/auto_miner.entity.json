@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "supermine_3000:auto_miner",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/supermine_3000_auto_miner"
+      },
+      "geometry": {
+        "default": "geometry.supermine_3000_auto_miner"
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ]
+    }
+  }
+}

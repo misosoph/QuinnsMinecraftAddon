@@ -1,0 +1,26 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "supermine_3000:obsidian_spear"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [
+      "O",
+      "O",
+      "S"
+    ],
+    "key": {
+      "O": {
+        "item": "minecraft:obsidian"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "supermine_3000:obsidian_spear",
+      "count": 1
+    }
+  }
+}
